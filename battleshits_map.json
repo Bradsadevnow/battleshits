@@ -1,0 +1,218 @@
+{
+  "title": "Battleshits",
+  "subline": "Lil' Revilers",
+  "status": "active_concept",
+  "purpose": "Compact agent handoff for current game direction. Prefer this for orientation; open markdown docs only when a task needs detail.",
+  "source_of_truth": {
+    "primary_doc": "BATTLESHITS_RAID.md",
+    "legacy_docs": {
+      "BATTLESHITS.md": "original 2-player duel direction; keep for vocabulary, NPC personalities, and early terminology",
+      "BATTLESHITS_ROGUELIKE.md": "superseded roguelike/card battler direction; scavenge for lore, floor flavor, and some boss framing",
+      "BATTLESHITS_CUT.md": "post-launch, stretch-goal, and intentionally cut ideas"
+    }
+  },
+  "project_shape": {
+    "genre": [
+      "turn-based boss gauntlet",
+      "fixed-party tactical raid",
+      "hex positioning + visible timeline"
+    ],
+    "pitch": "You are POOPKNIFE, raid leader of POOPKNIFE LLC, cleaning up sentient gas disasters Brad left behind across five fast food locations.",
+    "player_role": "raid leader / tactician, not frontline combatant",
+    "roster_model": "four specialists all deployed every fight",
+    "spatial_layers": [
+      "restaurant-scale hex maps",
+      "destructible walls",
+      "boss timeline telegraphs"
+    ],
+    "tone": [
+      "gross but readable",
+      "character-forward comedy",
+      "authored mechanics under absurd fiction"
+    ]
+  },
+  "roster": {
+    "fixed_party": [
+      {
+        "unit": "The Plunger",
+        "class_title": "Hazard Interception Specialist",
+        "role": "tank",
+        "identity": "stoic frontline anchor"
+      },
+      {
+        "unit": "The Wet Wipes",
+        "class_title": "Hold Management Consultant",
+        "role": "healer / cleanser",
+        "identity": "panicked optimist support"
+      },
+      {
+        "unit": "The Urinal Cake",
+        "class_title": "Biological Impact Analyst",
+        "role": "DoT DPS",
+        "identity": "slow setup, compound payoff"
+      },
+      {
+        "unit": "ARC",
+        "class_title": "Autonomous Remediation Consultant",
+        "role": "customizable hard DPS / sidekick",
+        "identity": "immortal, enthusiastic, subtly disastrous"
+      }
+    ],
+    "post_launch": [
+      {
+        "unit": "The Industrial Drain Snake",
+        "class_title": "Active Stank Technician",
+        "role": "future DPS expansion"
+      }
+    ]
+  },
+  "combat_core": {
+    "primary_resource": "HP",
+    "special_hazard": "Stank",
+    "stank_rules": {
+      "meaning": "boss mechanic and enrage pressure, not passive background damage",
+      "tiers": [
+        {
+          "name": "Washable",
+          "effect": "normal HP damage"
+        },
+        {
+          "name": "Burn It",
+          "effect": "double HP damage"
+        },
+        {
+          "name": "unnamed tier",
+          "effect": "instant death"
+        }
+      ]
+    },
+    "turn_flow": [
+      "boss telegraphs next action on visible timeline",
+      "player assigns cards across all specialists",
+      "movement and actions are budgeted from the same hand",
+      "player and boss resolve simultaneously",
+      "timeline advances"
+    ],
+    "action_economy": {
+      "cards_per_specialist_per_turn": 5,
+      "movement_cost": "1 card per 2 tiles moved",
+      "principle": "deployment and positioning are part of the economy"
+    },
+    "mob_layer": "Lil' Revilers occupy the grid as adds alongside bosses"
+  },
+  "arc_rules": {
+    "always_present": true,
+    "cannot_be_left_behind_narratively": true,
+    "combat_presence": "deployable in every fight",
+    "survivability": {
+      "stank_immune": true,
+      "hp_damage_immune": false,
+      "special_note": "most attacks can still hit ARC; Stank specifically does not affect him"
+    },
+    "resource_model": {
+      "resource": "Battery Life",
+      "max": 100,
+      "passive_drain_per_round": 5,
+      "standby_regen_per_round": 5,
+      "low_battery_threshold": 20,
+      "low_battery_effect": "all ability costs double",
+      "overuse_penalty": "429 Rate Limit lockout"
+    },
+    "kits": {
+      "melee": "toilet brush arm; adjacent pressure, commitment payoff",
+      "ranged": "aerosol can arm; focus-fire ranged pressure"
+    },
+    "signature_weirdness": [
+      "ult slot unlocked by obscure side mission",
+      "ult is a player-written prompt",
+      "if everyone else dies, ARC may continue acting and can accidentally support the boss before game over",
+      "ARC can also solo-finish a fight after a wipe and still count as a win"
+    ],
+    "teaching_role": "maps AI-learning concepts to diegetic mechanics"
+  },
+  "boss_route": [
+    {
+      "floor": 1,
+      "location": "Arby's",
+      "boss": "The Beef",
+      "lesson": "slow buildup, positioning, pacing"
+    },
+    {
+      "floor": 2,
+      "location": "McDonald's",
+      "boss": "Grimace",
+      "lesson": "AOE and spacing discipline"
+    },
+    {
+      "floor": 3,
+      "location": "KFC",
+      "boss": "The Colonel's Ghost",
+      "lesson": "status pressure and cleansing"
+    },
+    {
+      "floor": 4,
+      "location": "Burger King",
+      "boss": "The King",
+      "lesson": "adaptive phases and action reads"
+    },
+    {
+      "floor": 5,
+      "location": "Taco Bell",
+      "boss": "The Clog",
+      "lesson": "mythic finale, hidden HP phase, Fourth Meal curse"
+    }
+  ],
+  "campaign_structure": {
+    "campaign": "tight scripted boss ladder; no overworld map",
+    "between_fights": [
+      "briefings",
+      "after-action beats",
+      "support nodes / world flavor as needed"
+    ],
+    "post_campaign": "extended universe and cut/post-launch ideas unlock later"
+  },
+  "aesthetic_and_voice": {
+    "taglines": [
+      "You thought YOU had a shitty job...?",
+      "He made the mess. You are the consequence."
+    ],
+    "voice_priorities": [
+      "specialists talk constantly and distinctly",
+      "Line Cook acts as difficulty voice / debrief voice",
+      "ARC is sincere, upbeat, and frequently wrong"
+    ]
+  },
+  "implementation_direction": {
+    "overworld_and_meta": "RPG Maker MZ",
+    "combat_engine_candidate": "mtg_core reskinned into deterministic boss-pattern tactical combat",
+    "existing_assets": [
+      "69 Lil' Reviler enemy concepts/stats from FartVibe 6",
+      "slot machine logic available for Tavern reuse",
+      "trace logging infrastructure for wipe/debrief style features"
+    ]
+  },
+  "open_questions": [
+    "finalize exact specialist kits beyond currently described abilities",
+    "define how interrupts, blocks, and timeline interactions are represented in engine terms",
+    "settle campaign flow versus optional nodes/support spaces between bosses",
+    "replace or clarify leftover references to passive stank that conflict with the current raid framing",
+    "decide how much of ARC's AI-teaching layer is core game text versus optional easter egg material",
+    "determine what belongs in v1 versus BATTLESHITS_CUT"
+  ],
+  "agent_guidance": {
+    "when_to_open_markdown": [
+      "need boss-specific mechanics or flavor text",
+      "need exact dialogue/voice examples",
+      "need post-launch or cut-content reference",
+      "need detailed ARC behavior sequences"
+    ],
+    "when_json_should_be_enough": [
+      "basic orientation",
+      "project pitch summary",
+      "roster overview",
+      "combat model overview",
+      "current-vs-legacy doc routing"
+    ],
+    "anti_drift_rule": "If markdown and JSON disagree, markdown wins and JSON should be updated. Keep JSON short and current rather than comprehensive."
+  }
+}
